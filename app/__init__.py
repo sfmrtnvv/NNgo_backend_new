@@ -1,0 +1,1 @@
+"""NNgo FastAPI application package."""
